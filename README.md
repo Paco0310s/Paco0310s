@@ -32,7 +32,7 @@ Computer Systems Engineer from **Ocotlán, Jalisco, Mexico** with **4 years of e
 
 * **Mobile & Frontend:** Flutter, Dart, Riverpod, Native Android (Java & XML), MVVM Architecture, WebSockets
 * **Backend & Databases:** NestJS, Node.js, TypeScript, TypeORM, Microservices (NATS), RESTful APIs, JWT / RBAC, MySQL, Firebase
-* **DevOps & Cloud:** AWS, Docker, Linux (Ubuntu / Zorin OS), NGINX (Reverse Proxy & SSL), Git & GitHub
+* **DevOps & Cloud:** AWS, Docker, Linux (Ubuntu), NGINX (Reverse Proxy & SSL), Git & GitHub
 * **Teaching & Hardware:** Online Programming Instructor (`C`, `Python`, `Java`), Music Teacher (~10 years), IT Hardware Diagnostics
 
 ---
@@ -40,7 +40,7 @@ Computer Systems Engineer from **Ocotlán, Jalisco, Mexico** with **4 years of e
 ### 🌱 Currently Working On
 * Polishing **Admivida** for its commercial SaaS launch.
 * Maintaining and adding new audio/chord features to **App de Coros** on Google Play Store.
-* Teaching online programming fundamentals and advancing my English proficiency toward **B2**.
+* Teaching online programming fundamentals and strengthening my spoken English (currently B1).
 
 <div align="center">
   <br />
