@@ -10,7 +10,7 @@ Computer Systems Engineer from **Ocotlán, Jalisco, Mexico** with **4 years of e
 [![Google Play](https://img.shields.io/badge/Google_Play-Apps-34A853?style=for-the-badge&logo=google-play&logoColor=white)](https://play.google.com/store/apps/details?id=com.pacosotelo.coro)
 [![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:paco.sotelo0310@gmail.com)
 
-📄 **[Download Resume (English)](https://pacosotelo.com)** · 📄 **[Descargar CV (Español)](https://pacosotelo.com)**
+📄 **[Download Resume (English)](https://pacosotelo.com/assets/docs/CV-Francisco-Sotelo-EN.pdf)** · 📄 **[Descargar CV (Español)](https://pacosotelo.com/assets/docs/CV-Francisco-Sotelo-ES.pdf)**
 
 </div>
 
