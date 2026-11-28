@@ -21,7 +21,7 @@ Computer Systems Engineer from **Ocotlán, Jalisco, Mexico** with **4 years of e
 | Project | Description | Core Stack | Links |
 | :--- | :--- | :--- | :--- |
 | **Admivida** | Multi-tenant Cloud Point of Sale (POS), inventory, and financial management SaaS for small businesses. | `NestJS` `Flutter` `MySQL` `Docker` `NGINX` | [Web App](https://admividapp.pacosotelo.com/) · [Landing](https://admivida.pacosotelo.com/) |
-| **App de Coros** | Native Android liturgical songbook featuring a real-time frequency (Hz) string tuner (DSP), chord charts, and live setlists. | `Java` `Android SDK` `Firebase` `MVVM` | [Play Store](https://play.google.com/store/apps/details?id=com.pacosotelo.coro) · [Java Repo](https://github.com/Paco0310s/Cantos-App) · [Flutter Migration](https://github.com/Paco0310s/Cantos-Flutter-App) |
+| **App de Coros** | Native Android liturgical songbook featuring a real-time frequency (Hz) string tuner (DSP), chord charts, and live setlists. | `Java` `Android SDK` `Firebase` `MVVM` | [Play Store](https://play.google.com/store/apps/details?id=com.pacosotelo.coro) · [GitHub](https://github.com/Paco0310s/Cantos-App) |
 | **Sleepfy** | AI-powered sleep health assistant that analyzes rest habits to generate personalized nighttime routines (built solo in 6 weeks). | `Flutter` `NestJS` `MySQL` `LLMs` | [Web App](https://sleepfy.pacosotelo.com) · [Play Store](https://play.google.com/store/apps/details?id=com.pacosotelo.sleepfy) · [GitHub](https://github.com/Paco0310s/Sleepfy-App) |
 | **Tasty Go** | 4-app local delivery ecosystem (iOS/Android). Focused on the **Driver App** (live GPS & fares) and built the **Managers App** solo from scratch. | `Flutter` `Dart` `Node.js` `WebSockets` | [Play Store](https://play.google.com/store/apps/details?id=com.crownservices.tasty_client) · [App Store](https://apps.apple.com/mx/app/tasty-go/id6461645297) |
 | **Swiss Crown** | 7-app enterprise operational suite. Contributed to migrating the backend to decoupled **NestJS & NATS microservices** with RBAC. | `NestJS` `Microservices` `NATS` `Docker` | [Play Store](https://play.google.com/store/apps/details?id=com.crownservices.swiss_client) · [Website](https://swisscrown.com.mx) |
@@ -39,7 +39,7 @@ Computer Systems Engineer from **Ocotlán, Jalisco, Mexico** with **4 years of e
 
 ### 🌱 Currently Working On
 * Polishing **Admivida** for its commercial SaaS launch.
-* Migrating **App de Coros** from native Java to **Flutter**.
+* Maintaining and adding new audio/chord features to **App de Coros** on Google Play Store.
 * Teaching online programming fundamentals and advancing my English proficiency toward **B2**.
 
 <div align="center">
